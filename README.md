@@ -1,16 +1,51 @@
-# React + Vite
+# Personal Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**English** | [Türkçe](README.tr.md)
 
-Currently, two official plugins are available:
+A single-page personal portfolio site built with React and Vite, available in Turkish and English.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Two languages (TR / EN):** The initial language follows the browser language.
+- **Light / dark theme**
+- **Saved preferences:** Language and theme choices are stored in `localStorage`.
+- **Responsive design**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+React, Vite, Tailwind CSS, shadcn, TanStack Query, Axios
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+Requires Node.js (20.19+, 22.13+ or 24+).
+
+1. Install the dependencies:
+
+   ```bash
+   npm install
+   ```
+
+2. Create a `.env` file in the project root and add your Reqres API key:
+
+   ```
+   VITE_REQRES_API_KEY=your_api_key
+   ```
+
+3. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+### Illustrative Data Flow Diagram
+
+```mermaid
+graph LR
+A((Start)) -->B{Language?}-- EN --> C([EN Mock Data])
+A --> G{Theme?}
+B-- TR --> D([TR Mock Data])
+C --> E[Axios] -- POST --> I([Reqres API])
+I -- Response --> E --> F((App))
+G -- Light/Dark --> H([Visual Change]) --> F
+D --> E
+```

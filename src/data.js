@@ -19,7 +19,7 @@ const contentData = {
       },
     },
     heroSection: {
-      greeting: "Hi! 👋",
+      greeting: { p1: "Hello! 👋", p2: "Welcome to", p3: "My Personal Website" },
       intro:
         "I'm Tarik. I'm a full-stack developer. I can craft solid and scalable frontend products. <br/> Let's meet!",
       profileImage: profileImage,
@@ -143,7 +143,11 @@ const contentData = {
       },
     },
     heroSection: {
-      greeting: "Merhaba! 👋",
+      greeting: {
+        p1: "Merhaba! 👋",
+        p2: "Kişisel Web Siteme",
+        p3: "Hoş Geldiniz",
+      },
       intro:
         "Ben Tarik. Full-stack geliştiriciyim. Sağlam ve ölçeklenebilir frontend ürünleri geliştirebilirim. <br/> Hadi tanışalım!",
       profileImage: profileImage,
@@ -174,9 +178,9 @@ const contentData = {
       ],
     },
     profileSection: {
-      title: "Profil",
+      title: "Profilim",
       basicInfo: {
-        title: "Temel Bilgiler",
+        title: "Bilgilerim",
         items: [
           { label: "Doğum Tarihi:", value: "15.03.2000" },
           { label: "İkamet Şehri:", value: "Frankfurt am Main" },

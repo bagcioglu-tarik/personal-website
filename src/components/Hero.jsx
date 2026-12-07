@@ -2,6 +2,7 @@ import { LanguageContext } from "@/contexts/LangContext";
 import useContent from "@/hooks/useContent";
 import { useContext } from "react";
 import Deco from "./Deco";
+import { Typewriter } from "react-simple-typewriter";
 
 export default function Hero() {
   const { data: content } = useContent();
@@ -15,7 +16,20 @@ export default function Hero() {
           <div className="md:flex-2">
             <section className="relative z-1">
               <p className="lg:text-3xl md:text-2xl text-xl mb-4">
-                {content[language].heroSection.greeting}
+                <Typewriter
+                  cursor
+                  cursorBlinking
+                  cursorColor="var(--primary)"
+                  delaySpeed={1500}
+                  deleteSpeed={25}
+                  loop={0}
+                  typeSpeed={75}
+                  words={[
+                    content[language].heroSection.greeting.p1,
+                    content[language].heroSection.greeting.p2,
+                    content[language].heroSection.greeting.p3,
+                  ]}
+                />
               </p>
               <h1
                 className="lg:text-5xl md:text-4xl text-3xl lg:leading-16 md:leading-12 leading-10"
