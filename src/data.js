@@ -16,7 +16,7 @@ const contentData = {
       languageSwitch: {
         language: "TR",
         ariaLabel: "Switch language to Turkish",
-      },    
+      },
     },
     heroSection: {
       greeting: "Hi! 👋",
@@ -24,11 +24,11 @@ const contentData = {
         "I'm Tarik. I'm a full-stack developer. I can craft solid and scalable frontend products. <br/> Let's meet!",
       profileImage: profileImage,
       socials: [
-        {          
+        {
           alt_text: "linkedin",
           link: "https://www.linkedin.com/in/tarikbagcioglu",
         },
-        {        
+        {
           alt_text: "github",
           link: "https://github.com/tarikbagcioglu",
         },
@@ -126,9 +126,9 @@ const contentData = {
       title: "Let's work together <br/> on your next product.",
       links: [
         { text: "Github", url: "https://github.com/bagcioglu-tarik" },
-        { text: "Kişisel Blog", url: "#" },
+        { text: "Personal Blog", url: "#" },
         { text: "Linkedin", url: "https://www.linkedin.com" },
-        { text: "E-posta", url: "mailto:tarikbagcioglu@gmail.com" },
+        { text: "Email", url: "mailto:tarikbagcioglu@gmail.com" },
       ],
       linkColors: ["#1769FF", "#000", "#0077B5", "#AF0C48"],
     },
@@ -140,7 +140,7 @@ const contentData = {
       languageSwitch: {
         language: "EN",
         ariaLabel: "İngilizceye geçmek için tıklayın",
-      },    
+      },
     },
     heroSection: {
       greeting: "Merhaba! 👋",
@@ -148,11 +148,11 @@ const contentData = {
         "Ben Tarik. Full-stack geliştiriciyim. Sağlam ve ölçeklenebilir frontend ürünleri geliştirebilirim. <br/> Hadi tanışalım!",
       profileImage: profileImage,
       socials: [
-        {          
+        {
           alt_text: "linkedin",
-          link: "https://www.linkedin.com/tarikbagcioglu",
+          link: "https://www.linkedin.com/in/tarikbagcioglu",
         },
-        {          
+        {
           alt_text: "github",
           link: "https://github.com/tarikbagcioglu",
         },
@@ -163,7 +163,7 @@ const contentData = {
       },
     },
     skillsSection: {
-      title: "Yetenekler",
+      title: "Severek Kullandığım Araçlar",
       skills: [
         { name: "JavaScript", icon: javascriptIcon },
         { name: "React", icon: reactIcon },
@@ -179,7 +179,7 @@ const contentData = {
         title: "Temel Bilgiler",
         items: [
           { label: "Doğum Tarihi:", value: "15.03.2000" },
-          { label: "İkamet Şehri", value: "Ankara" },
+          { label: "İkamet Şehri:", value: "Frankfurt am Main" },
           {
             label: "Eğitim Durumu:",
             value: "İbn Haldun Üniversitesi, Medya ve İletişim, Lisans, 2024",

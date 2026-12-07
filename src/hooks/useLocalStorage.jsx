@@ -18,8 +18,8 @@ export default function useLocalStorage(key, initialValue) {
       localStorage.setItem(key, JSON.stringify(value));
     } catch (error) {
       console.error(key + " LocalStor Yazma Hatasi: " + error);
-    } 
-  }, [key, value])
+    }
+  }, [key, value]);
 
   return [value, setValue];
 }

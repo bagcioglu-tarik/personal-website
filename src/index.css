@@ -140,5 +140,3 @@ strong {
 .margins {
   @apply mx-auto my-0 xl:max-w-270 lg:max-w-230 md:max-w-170 sm:max-w-120 max-w-70;
 }
-
-
