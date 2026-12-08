@@ -9,7 +9,7 @@ import useLocalizedContent from "@/hooks/useLocalizedContent";
 export default function Header() {
   const { theme, setTheme } = useContext(ThemeContext);
   const { header } = useLocalizedContent()
-  const { setLanguage } = useContext(LanguageContext);
+  const { language, setLanguage } = useContext(LanguageContext);
 
   return (
     <header className=" bg-(--secondary-background) ">

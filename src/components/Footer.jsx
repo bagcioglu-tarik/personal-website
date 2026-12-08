@@ -2,7 +2,7 @@ import useLocalizedContent from "@/hooks/useLocalizedContent"
 import Deco from "./Deco";
 
 export default function Footer() {
-  const { footerSection } = useLocalizedContent()
+const { footerSection } = useLocalizedContent()  
 
   return (
     <footer>
