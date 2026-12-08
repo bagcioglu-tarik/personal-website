@@ -148,7 +148,7 @@ function CarouselItem({ className, ...props }) {
 
 function CarouselPrevious({
   className,
-  variant = "outline",
+  variant = "secondary",
   size = "icon-lg",
   ...props
 }) {
@@ -170,7 +170,7 @@ function CarouselPrevious({
       onClick={scrollPrev}
       {...props}
     >
-      <ChevronLeftIcon />
+      <ChevronLeftIcon className="size-5" />
       <span className="sr-only">Previous slide</span>
     </Button>
   );
@@ -178,7 +178,7 @@ function CarouselPrevious({
 
 function CarouselNext({
   className,
-  variant = "outline",
+  variant = "secondary",
   size = "icon-lg",
   ...props
 }) {
@@ -200,7 +200,7 @@ function CarouselNext({
       onClick={scrollNext}
       {...props}
     >
-      <ChevronRightIcon />
+      <ChevronRightIcon className="size-5" />
       <span className="sr-only">Next slide</span>
     </Button>
   );
