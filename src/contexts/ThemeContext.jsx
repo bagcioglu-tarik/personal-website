@@ -5,8 +5,11 @@ export const ThemeContext = createContext();
 
 export const ThemeProvider = ({ children }) => {
   const isDarkMode = window.matchMedia("(prefers-color-scheme: dark)").matches;
-  
-  const [theme, setTheme] = useLocalStorage("theme", isDarkMode ? "dark" : "light");
+
+  const [theme, setTheme] = useLocalStorage(
+    "theme",
+    isDarkMode ? "dark" : "light",
+  );
 
   useEffect(() => {
     const root = window.document.documentElement;

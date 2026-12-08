@@ -1,24 +1,22 @@
-import { LanguageContext } from "@/contexts/LangContext";
-import useContent from "@/hooks/useContent";
-import { useContext } from "react";
+
+import useLocalizedContent from "@/hooks/useLocalizedContent";
 import Deco from "./Deco";
 
 export default function Skills() {
-  const { data: content } = useContent();
-  const { language } = useContext(LanguageContext);
+  const { skillsSection } = useLocalizedContent()
 
   return (
     <section className="relative">
       <div className="relative margins">
         <Deco className="w-30.25 h-30.25 right-25 -top-15 rounded-full border-[#d9d9d9] border-20"></Deco>
         <h2 className="pt-20 md:pb-14 pb-8 text-center text-3xl md:text-4xl">
-          {content[language].skillsSection.title}
+          {skillsSection.title}
         </h2>
 
         <div className="lg:flex justify-center md:pb-32.5 pb-25 grid md:grid-cols-3 grid-cols-2">
-          {content[language].skillsSection.skills.map((skill, index) => (
+          {skillsSection.skills.map((skill, index) => (
             <div
-              className="flex flex-col items-center justify-center p-4 gap-2.5 uppercase lg:text-2xl md:text-xl text-lg text-[#777] min-w-0"
+              className="flex flex-col items-center justify-center p-4 gap-2.5 uppercase lg:text-2xl md:text-xl text-lg text-foreground min-w-0"
               key={index}
             >
               <img

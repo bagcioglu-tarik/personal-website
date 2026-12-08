@@ -1,6 +1,4 @@
 import useContent from "@/hooks/useContent";
-import { ThemeProvider } from "./contexts/ThemeContext";
-import { LanguageProvider } from "./contexts/LangContext";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import Skills from "./components/Skills";
@@ -19,20 +17,16 @@ function App() {
 
   return (
     <>
-      <LanguageProvider>
-        <ThemeProvider>
-          <Header />
-        </ThemeProvider>
+      <Header />
 
-        <main className="overflow-hidden">
-          <Hero />
-          <Skills />
-          <About />
-          <Projects />
-        </main>
+      <main className="overflow-hidden">
+        <Hero />
+        <Skills />
+        <About />
+        <Projects />
+      </main>
 
-        <Footer />
-      </LanguageProvider>
+      <Footer />
     </>
   );
 }

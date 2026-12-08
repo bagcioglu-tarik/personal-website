@@ -1,7 +1,6 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
-@import "@fontsource-variable/geist";
 @import "@fontsource-variable/inter";
 
 @custom-variant dark (&:is(.dark *));
@@ -134,7 +133,7 @@
 }
 
 strong {
-  color: var(--primary);
+  color: var(--sidebar-primary);
 }
 
 .margins {

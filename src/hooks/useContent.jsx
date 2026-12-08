@@ -1,20 +1,12 @@
 import { useQuery } from "@tanstack/react-query";
 import contentData from "@/data";
-import axios from "axios";
+import { API } from "@/lib/axiosInstance";
 
 export default function useContent() {
   const { data, isLoading, error } = useQuery({
     queryKey: ["contents"],
-    queryFn: () =>
-      axios
-        .post("https://reqres.in/api/workintech", contentData, {
-          headers: {
-            "x-api-key": import.meta.env.VITE_REQRES_API_KEY,
-          },
-        })
-        .then((res) => res.data)
-        .catch((error) => console.log(error)),
-    staleTime: Infinity,
+    queryFn: () => API.post("/workintech", contentData).then((res) => res.data),
+    staleTime: 1000 * 60 * 5,
   });
   return { data, isLoading, error };
 }
