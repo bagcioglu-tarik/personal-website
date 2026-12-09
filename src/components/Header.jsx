@@ -17,7 +17,7 @@ export default function Header() {
       <div className="margins md:py-16 py-8 flex flex-row-reverse max-sm:justify-center">
         <div className="ml-3">
           <button
-            id="language-switch"
+            data-testid="language-switch"
             aria-label={header.languageSwitch.ariaLabel}
             className="font-bold cursor-pointer hover:text-primary transition-[color] duration-300 ease-in-out"
             onClick={() => setLanguage(language === "en" ? "tr" : "en")}
@@ -29,11 +29,13 @@ export default function Header() {
 
         <div className="flex items-center gap-2 border-r-2 border-secondary-foreground pr-3">
           <Switch
+            data-testid="dark-mode-switch"
             id="dark-mode"
             onClick={() => setTheme(theme === "light" ? "dark" : "light")}
             checked={theme === "light"}
           />
           <Label
+            data-testid="dark-mode-label"
             htmlFor="dark-mode"
             className="cursor-pointer hover:text-primary transition-[color] duration-300 ease-in-out"
           >
